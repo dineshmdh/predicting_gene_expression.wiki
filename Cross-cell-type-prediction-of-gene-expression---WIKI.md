@@ -1,5 +1,3 @@
-# Predicting_gene_expression wiki
-
 Here we explain the idea behind the modeling framework, comparison against current state-of-the-art, and some drawbacks of the model. 
 
 ## Idea behind Neural Network based modeling framework
