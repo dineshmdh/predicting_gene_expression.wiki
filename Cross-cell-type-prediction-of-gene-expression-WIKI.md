@@ -3,7 +3,7 @@ Here we explain the idea behind the modeling framework, comparison against curre
 ## Idea behind Neural Network based modeling framework
 Being a cross-cell type supervised model, training, validation and testing the gene-regulation neural net model is done using a disjoint subset of cell types that are grouped by their lineage. We use neural networks to model non-linear, synergistic and potentially hierarchical regulatory relationships between regulatory chromatin sites and TFs. For every gene, ENCODE enhancers near its TSS and a set of predicted regulatory TFs (Transcription Factors) obtained from [CellNet](https://www.ncbi.nlm.nih.gov/pubmed/25126793) are used as features. 
 
-![Pipeline and Modeling Framework](https://github.com/dineshmdh/predicting_gene_expression/blob/master/Images/methods_protocol_and_NNframework.pdf "Modeling framework")
+![Pipeline and Modeling Framework](https://github.com/dineshmdh/predicting_gene_expression/blob/master/Images/methods_protocol_and_NNframework.png "Modeling framework")
 
 
 ## Comparison against JEME model
