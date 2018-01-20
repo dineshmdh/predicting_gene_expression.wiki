@@ -5,7 +5,7 @@ Being a cross-cell type supervised model, training, validation and testing the g
 
 ![Pipeline and Modeling Framework](https://github.com/dineshmdh/predicting_gene_expression/blob/master/Images/methods_protocol_and_NNframework.png "Modeling framework")
 
-Figure *A* above shows the data processing steps. Please see [this repository](https://github.com/dineshmdh/pool_gene_infos) for details on how the Epigenomics Roadmaps (which includes 14 ENCODE samples) were processed. Figure *B* shows the simple neural network modeling framework. Note that we allow at most two hidden layers - the number of hidden layers and hidden units in each hidden layer is chosen using TPE algorithm implementation in [hyperopt](https://github.com/hyperopt/hyperopt).
+**Figure A** above shows the data processing steps. Please see [this repository](https://github.com/dineshmdh/pool_gene_infos) for details on how the Epigenomics Roadmaps (which includes 14 ENCODE samples) were processed. **Figure B** shows the simple neural network modeling framework. Note that we allow at most two hidden layers - the number of hidden layers and hidden units in each hidden layer is chosen using TPE algorithm implementation in [hyperopt](https://github.com/hyperopt/hyperopt).
 
 
 ## Comparison against JEME model
